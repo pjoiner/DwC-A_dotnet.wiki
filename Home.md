@@ -2,4 +2,4 @@
 
 A simple NuGet package for reading Darwin Core Archive (DwC-A) files.
 
-## Documentation
+## [Documentation](https://github.com/pjoiner/DwC-A_dotnet/wiki/Documentation)
