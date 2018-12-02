@@ -1,5 +1,3 @@
-# Documentation
-
 ## Contents
 - Basic Usage
   * [Reading Core File Data](#reading-core-file-data)
