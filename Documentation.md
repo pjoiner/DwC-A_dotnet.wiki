@@ -4,6 +4,7 @@
   * [Read Archive Meta data](#read-archive-meta-data)
   * [Reading Extension Files](#reading-extension-files)
   * [Using LinQ](#using-linq)
+  * [Try the LinQPad Driver](#try-the-linqpad-driver)
 
 ## Reading Core File Data
 
@@ -92,3 +93,6 @@ var vernacularNames = archive.CoreFile.DataRows
                             VernacularNames = vernacularNameLookup[t["id"]]
                         });
 ``` 
+## Try the LinQPad Driver
+
+To try out LinQ queries against DwC-A archive files try out the [DwC-A LinQPad Dynamic Data Driver](https://github.com/pjoiner/DwC-A_LINQPad_Driver).
