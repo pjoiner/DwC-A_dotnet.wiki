@@ -5,6 +5,7 @@ Beginning with version 0.3.0 of the library files may be read asynchronously usi
 ## Contents
 * [Reading Core File Data](#reading-core-file-data)
 * [Reading Extension Files](#reading-extension-files)
+* [Using LinQ with IAsyncFileReader](#using-linq-with-iasyncfilereader)
 
 ## Reading Core File Data
 
@@ -43,4 +44,13 @@ Extension files may be accessed using the new `GetAsyncFileReaderByFileName` or 
 var fileName = "occurrence.txt";
 IAsyncFileReader fileReader = archive.Extensions.GetAsyncFileReaderByFileName(fileName);
 IEnumerable<IAsyncFileReader> fileReaders = archive.Extensions.GetAsyncFileReadersByRowType(RowTypes.Occurrence); 
+```
+## Using LinQ with IAsyncFileReader
+
+The `IAsyncFileReader` can be used to return a `ValueTask<IRow[]>` using LinQ.
+
+```
+var fileName = "occurrence.txt";
+IAsyncFileReader fileReader = archive.Extensions.GetAsyncFileReaderByFileName(fileName);
+var array = await fileReader.GetRowsAsync().ToArrayAsync();
 ```
