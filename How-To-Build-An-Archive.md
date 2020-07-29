@@ -1,4 +1,4 @@
-# How To Build An Archive
+> :bulb: **NOTE:**  Starting with version 0.4.0 it is possible to create archives using existing data.
 
 Building an archive is a complex process involving multiple steps to generate data files, meta data and compression.
 
