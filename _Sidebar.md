@@ -5,6 +5,9 @@
   * [Reading Extension Files](https://github.com/pjoiner/DwC-A_dotnet/wiki/Documentation#reading-extension-files)
   * [Using the Async FileReaders](https://github.com/pjoiner/DwC-A_dotnet/wiki/Using-the-AsyncFileReaders)
   * [Using LinQ](https://github.com/pjoiner/DwC-A_dotnet/wiki/Documentation#using-linq)
+    * [Reading Core File Data](#reading-core-file-data)
+    * [Reading Extension Files](#reading-extension-files)
+    * [Using LinQ with IAsyncFileReader](#using-linq-with-iasyncfilereader)
   * [Try the LinQPad Driver](https://github.com/pjoiner/DwC-A_dotnet/wiki/Documentation#try-the-linqpad-driver)
 - Advanced
   * [How to Build an Archive](https://github.com/pjoiner/DwC-A_dotnet/wiki/How-To-Build-An-Archive)
