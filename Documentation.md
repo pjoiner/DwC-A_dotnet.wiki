@@ -8,6 +8,7 @@
   * [Try the LinQPad Driver](#try-the-linqpad-driver)
 - Advanced
   * [How to Build an Archive](https://github.com/pjoiner/DwC-A_dotnet/wiki/How-To-Build-An-Archive)
+  * [Configuration](https://github.com/pjoiner/DwC-A_dotnet/wiki/Configuration)
 
 ## Reading Core File Data
 
