@@ -2,11 +2,6 @@ Beginning with version 0.3.0 of the library files may be read asynchronously usi
 
 > Note: Version 0.3.0 - 0.4.0 requires dotnet standard 2.1 or dotnet Core 3.0.
 
-## Contents
-* [Reading Core File Data](#reading-core-file-data)
-* [Reading Extension Files](#reading-extension-files)
-* [Using LinQ with IAsyncFileReader](#using-linq-with-iasyncfilereader)
-
 ## Reading Core File Data
 
 ```
