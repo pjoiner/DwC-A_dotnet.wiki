@@ -1,3 +1,5 @@
+> :bulb: **NOTE:**  This feature is available starting with version 0.5.0 of the library.
+
 The library now has a pattern for configuring various internal classes to adapt to the user's needs. Configuration parameters are set using a lambda in the Archive factory as follows. Use the generic Add method of the FactoryConfiguration class to add each configuration class.
 
 ```
