@@ -1,6 +1,6 @@
 Beginning with version 0.3.0 of the library files may be read asynchronously using the `IAsyncFileReader` interface.
 
-> Note: Version 0.3.0 requires dotnet standard 2.1 or dotnet Core 3.0.
+> Note: Version 0.3.0 - 0.4.0 requires dotnet standard 2.1 or dotnet Core 3.0.
 
 ## Contents
 * [Reading Core File Data](#reading-core-file-data)
