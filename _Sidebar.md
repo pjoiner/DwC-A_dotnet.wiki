@@ -1,6 +1,6 @@
 ## Contents
-- Basic Usage
-  * [Reading Core File Data](#reading-core-file-data)
+- [Basic Usage](https://github.com/pjoiner/DwC-A_dotnet/wiki/Documentation)
+  * [Reading Core File Data](https://github.com/pjoiner/DwC-A_dotnet/wiki/Documentation#reading-core-file-data)
   * [Read Archive Meta data](#read-archive-meta-data)
   * [Reading Extension Files](#reading-extension-files)
   * [Using the Async FileReaders](https://github.com/pjoiner/DwC-A_dotnet/wiki/Using-the-AsyncFileReaders)
