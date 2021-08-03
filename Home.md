@@ -8,4 +8,4 @@ To add DwC-A_dotnet to your project run the following command in the Visual Stud
 
 	PM> Install-Package DwC-A_dotnet
 
-## [Documentation](https://github.com/pjoiner/DwC-A_dotnet/wiki/Documentation)
+## [Documentation](https://github.com/pjoiner/DwC-A_dotnet/wiki/Basic-Usage)
