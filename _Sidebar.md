@@ -1,5 +1,5 @@
 ## Contents
-- [Basic Usage](https://github.com/pjoiner/DwC-A_dotnet/wiki/Documentation)
+- [Basic Usage](https://github.com/pjoiner/DwC-A_dotnet/wiki/Basic-Usage)
   * [Reading Core File Data](https://github.com/pjoiner/DwC-A_dotnet/wiki/Documentation#reading-core-file-data)
   * [Read Archive Meta data](https://github.com/pjoiner/DwC-A_dotnet/wiki/Documentation#read-archive-meta-data)
   * [Reading Extension Files](https://github.com/pjoiner/DwC-A_dotnet/wiki/Documentation#reading-extension-files)
