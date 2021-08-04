@@ -15,7 +15,7 @@ ConvertResult TryConvertNullable<T>(string term, out T? value)
 ConvertResult TryConvertNullable<T>(int index, out T? value) 
 ```
 
-The Convert and ConvertNullable overloads will throw on parsing errors and the TryConvert overloads will return a ConvertResult that indicates whether conversion was successful or not and a message indicating the type of error that occurred.  ConvertResult implements the bool operator so that it can be used in the idiomatic way of TryParse without examining the ConvertResult properties directly.
+The Convert and ConvertNullable overloads will throw on parsing errors and the TryConvert overloads will return a `ConvertResult` that indicates whether conversion was successful or not and a message indicating the type of error that occurred.  ConvertResult implements the bool operator so that it can be used in the idiomatic way of TryParse without examining the ConvertResult properties directly.
 
 ```cs
 if( row.TryConvert<DateTime>(Terms.eventDate, out DateTime eventDate) )
