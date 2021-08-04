@@ -23,7 +23,7 @@ if( row.TryConvert<DateTime>(Terms.eventDate, out DateTime eventDate) )
     //Use eventDate here
 }
 ```
-ConvertResult can be used to log parsing errors which is helpful in troubleshooting issues file data.  For example, if processing a data file where decimalLatitude may be null the missing rows may be logged as follows.
+ConvertResult can be used to log parsing errors which is helpful in troubleshooting issues with file data.  For example, if processing a data file where decimalLatitude may be null the missing rows may be logged as follows.
 
 ```cs
 using DwC_A.Extensions;
