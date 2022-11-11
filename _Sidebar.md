@@ -7,7 +7,7 @@
     * [Reading Core File Data](https://github.com/pjoiner/DwC-A_dotnet/wiki/Using-the-AsyncFileReaders#reading-core-file-data)
     * [Reading Extension Files](https://github.com/pjoiner/DwC-A_dotnet/wiki/Using-the-AsyncFileReaders#reading-extension-files)
     * [Using LinQ with IAsyncFileReader](https://github.com/pjoiner/DwC-A_dotnet/wiki/Using-the-AsyncFileReaders#using-linq-with-iasyncfilereader)
-  * [Using LinQ](https://github.com/pjoiner/DwC-A_dotnet/wiki/Documentation#using-linq)
+  * [Using LinQ](https://github.com/pjoiner/DwC-A_dotnet/wiki/Basic-Usage#using-linq)
   * [Type Conversion](https://github.com/pjoiner/DwC-A_dotnet/wiki/Type-Conversion)
   * [Try the LinQPad Driver](https://github.com/pjoiner/DwC-A_dotnet/wiki/Documentation#try-the-linqpad-driver)
 - Advanced
