@@ -9,7 +9,7 @@
     * [Using LinQ with IAsyncFileReader](https://github.com/pjoiner/DwC-A_dotnet/wiki/Using-the-AsyncFileReaders#using-linq-with-iasyncfilereader)
   * [Using LinQ](https://github.com/pjoiner/DwC-A_dotnet/wiki/Basic-Usage#using-linq)
   * [Type Conversion](https://github.com/pjoiner/DwC-A_dotnet/wiki/Type-Conversion)
-  * [Try the LinQPad Driver](https://github.com/pjoiner/DwC-A_dotnet/wiki/Documentation#try-the-linqpad-driver)
+  * [Try the LinQPad Driver](https://github.com/pjoiner/DwC-A_LINQPad_Driver)
 - Advanced
   * [How to Build an Archive](https://github.com/pjoiner/DwC-A_dotnet/wiki/How-To-Build-An-Archive)
   * [Configuration](https://github.com/pjoiner/DwC-A_dotnet/wiki/Configuration)
