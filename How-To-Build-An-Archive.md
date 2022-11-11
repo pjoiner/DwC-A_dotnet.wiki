@@ -6,7 +6,7 @@ Classes use a fluent builder pattern to make the code readable and easier to cre
 
 1. [Build Field Meta Data](#build-field-meta-data).
 1. [Build File Meta Data](#build-file-meta-data)
-1. [Build Row Data and Write to File](#build-row-data)
+1. [Build Row Data and Write to File](#build-row-data-and-write-to-file)
 1. [Build Archive](#build-archive)
 
 The following example creates a simple archive containing one data file with the following data. Full examples may be found in the ArchiveWriterTests.cs file under unit tests.
